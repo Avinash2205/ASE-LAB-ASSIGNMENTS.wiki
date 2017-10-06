@@ -2,7 +2,7 @@
 
 ### AIM
 
-The main aim of this assignment is to provide an overview on creating an ionic application. This application focuses on google maps API and text to speech recognition.
+The main aim of this assignment is to provide an overview on creating an ionic application. This application focuses on mash up web services such as google maps API and text to speech recognition.
 
 In this ionic application, three pages have been designed in both the ionic and android format which gives the overview of the application.The pages designed are Main Page,Signup Page,Login page and Home page.
 
@@ -43,11 +43,11 @@ The home page displays the buttons of Apis used and logout.User can logout from 
 
 ### Google Maps Web Services
 
-In this web services, an api key is generated for google maps.This Api key is used in the code in order to get the map of the desired location.
+In this web services, an Api key is generated for google maps.This Api key is used in the code in order to get the map of the desired location.The web services used here are different from the previous ones in order to explore the new Api's available in the Restful .
 
   
 
-![](https://github.com/Avinash2205/ASE-LAB-ASSIGNMENTS/blob/master/Lab_Assignment-6/Documentation/Google%20maps%20webpage.png)
+![](https://github.com/Avinash2205/ASE-LAB-ASSIGNMENTS/blob/master/Lab_Assignment-6/Documentation/Google%20maps%20web%20page.png)
 
 
 

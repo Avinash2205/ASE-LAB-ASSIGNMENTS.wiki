@@ -110,7 +110,6 @@ Below is the testing performed upon the various cases.The test is performed upon
 
 
 
-![](https://github.com/Avinash2205/ASE-LAB-ASSIGNMENTS/blob/master/Lab_Assignment-6/Documentation/Unit%20testing.PNG)
-
+![](https://github.com/Avinash2205/ASE-LAB-ASSIGNMENTS/blob/master/Lab_Assignment-6/Documentation/Unit%20Testing%20Case.PNG)
 
 In this assignment, the ionic application and its android version has been shown which is useful for deploying in any type of new applications.

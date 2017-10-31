@@ -136,6 +136,10 @@ The details which we have entered at the time of delete venue will be deleted in
 
 
 
+I have taken some help from the tutorial code which was explained in the class and applied it to my application in order to acquire the desired output.
+
+
+
 https://foursquare.com/developers/apps
 
 

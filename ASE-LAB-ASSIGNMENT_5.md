@@ -29,6 +29,7 @@ In this activity, the user can select from the available folders or he can acces
 
 ## Identification of Images
 
+
 The image is encrypted into the clarifai application.This application predicts the captured image with the components associated with it.
 
 
